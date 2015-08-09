@@ -2,6 +2,7 @@
 
 - [开发日记](开发日记)
 - [理解Rabbitmq](理解Rabbitmq)
+- [Git Push 避免用户名和密码方法](Git Push 避免用户名和密码方法)
 
 ## 开发文档
 
