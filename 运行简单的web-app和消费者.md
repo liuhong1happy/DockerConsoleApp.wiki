@@ -25,7 +25,7 @@
 
 ## Docker环境更新
 
-   wget -N https://get.docker.com/ | sh
+    wget -N https://get.docker.com/ | sh
 
 ## python环境安装
 
