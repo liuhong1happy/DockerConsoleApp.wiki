@@ -67,8 +67,8 @@
 
 ## 运行web app
 
-   python manage.py
+    python manage.py
 
 ## 运行消费者
  
-   python consumer.py
+    python consumer.py
