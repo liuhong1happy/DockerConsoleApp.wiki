@@ -53,11 +53,11 @@
 
 ## 运行相关容器
 
-    - [docker-gitbook](https://github.com/Dockerlover/docker-gitbook) 
-    - [docker-redis](https://github.com/Dockerlover/docker-redis) 
-    - [docker-gitlab](https://github.com/Dockerlover/docker-gitlab) 
-    - [docker-mongodb](https://github.com/Dockerlover/docker-mongodb)
-    - [docker-rabbitmq](https://github.com/Dockerlover/docker-rabbitmq)
+- [docker-gitbook](https://github.com/Dockerlover/docker-gitbook) 
+- [docker-redis](https://github.com/Dockerlover/docker-redis) 
+- [docker-gitlab](https://github.com/Dockerlover/docker-gitlab) 
+- [docker-mongodb](https://github.com/Dockerlover/docker-mongodb)
+- [docker-rabbitmq](https://github.com/Dockerlover/docker-rabbitmq)
 
 ## GitLab OAuth
 
